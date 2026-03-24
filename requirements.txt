@@ -1,0 +1,5 @@
+moviepy==1.0.3
+pillow
+requests
+elevenlabs==1.0.0  # hoặc phiên bản mới nhất 2026, pip install elevenlabs
+pydub  # để xử lý audio nếu cần
